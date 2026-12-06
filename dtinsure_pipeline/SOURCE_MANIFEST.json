@@ -1,0 +1,141 @@
+{
+  "snapshot": "Recovered DTINSURE revision, uploaded 2026-12-06",
+  "scope": "Earlier thermal, insurance, structural-uncertainty and sparse-claims analysis; latest owner-insurer investment implementation not verified in this snapshot.",
+  "seed": 20260930,
+  "files": {
+    "analysis/src/check_rolling_validation.py": "7ad87b60e786c5f44ec4b2abafb1e8e6261c55e13bb084992227e7c5e9228070",
+    "analysis/src/climate.py": "4956a79006e268c27ef868901badc56c1ed6dc3e45253fd046d14538e888d82d",
+    "analysis/src/comparators.py": "e1147b8763bd7dc9efc1b84768acc2e00d968e860b21f31a6e5e94b39ef84c8f",
+    "analysis/src/config.py": "6fd79cc8761efc8f96d373971d93993761229d3fa2df2fe2aaef47c183fae50d",
+    "analysis/src/decisions.py": "5a2a5f375cbd95cf8ef2e214f67d98148f520e1918e3edee67fe62327e5709f4",
+    "analysis/src/export_submission_tables.py": "8964d90cb21d7b7bdcb1c05155fb314b9acbbe272a66bb52e28e0c58846a1eb7",
+    "analysis/src/figcheck.py": "7f46ef3b375cb8b390b5dbf8f8a2850f03fb21d1e392254c2225d37f2f1df5c0",
+    "analysis/src/figure_claims.py": "d6e7e3baf9c5ae5eaa7054e316f9f2c565f8a90acee187d1506d72dfc8e50d3a",
+    "analysis/src/figures.py": "60e3428e3250ce00cdcc378bf28a614bee610509cdc5d9957f2e2c571ec788ea",
+    "analysis/src/figures_streamlined.py": "74955e8218299dfbdbe2cfc38b13ba0d0d4c5afcba582b9947759a36c43bb25c",
+    "analysis/src/figures_v2.py": "a664694cf32a0a0f55ee7feeecec564b77b20f20b65f8b701315deac7231972c",
+    "analysis/src/final_figures.py": "6856239af3ede6d93dd8cbc8cd1b55e65d71beb9ccd40e2a26df5e949221c3a2",
+    "analysis/src/insurance.py": "0b5e6cc7f45625e80aefbd4c20ec9518c76113da647821d34096f68e787023f6",
+    "analysis/src/mission.py": "8d5ce28466c882a21679eb048e41a9bcf5e37e46523ade35b07dec65bd109416",
+    "analysis/src/monitor.py": "8f299de5d886b23049b7b8954cb26a96e397e37932aad4669e15fc288d7b50df",
+    "analysis/src/nist.py": "442823b3f39343f9e0294c70bb63e269cffd00c60ae9828747c3331ae6a637b3",
+    "analysis/src/parametric.py": "749fbc2dad727c4e3c9d262ac12d915ad3d4296d92428f50d7978f8d44054ad8",
+    "analysis/src/pipeline.py": "2ac64733f61984600c55f28c7bde860f03770d688f8812b057651b9f07bab4bb",
+    "analysis/src/reliability.py": "e63315719c88c408d90d2a9f67a602685db7cf01b6030595f1ce901109bd0b4c",
+    "analysis/src/scada.py": "530e74f98fe9c834a6595f3d36e7d405e13eea221c1324c4c902baa4d8aa1ff3",
+    "analysis/src/seasonal.py": "0b458a9cea54fe347b6437af967bc007f36fa196133ba68b739305263c3734ef",
+    "analysis/src/stage10_claims_benchmarks.py": "e1250ab2792e324f12282a711606d334eaee9226b7784ee39f35ed5b39455d8c",
+    "analysis/src/stage10_weather_layer.py": "401351040e3864d59b5bd5d01ed69ee9c14aff60d8ade11ddfd781fce2e7483a",
+    "analysis/src/stage11_plant_model.py": "d667853372ad5d948cf9fcb59e51b1d8fb7746497b68a6caea4376ae422b88f4",
+    "analysis/src/stage1_thermal.py": "01299ac02586f450cf808fb0ecbbbb56cac1dcb3779a4849d79565dfb4169df5",
+    "analysis/src/stage1b_monitor.py": "6e32ff44da930615c0a16949cc4d045841619ed59026db0881db244a13b4e1c3",
+    "analysis/src/stage1c_nist.py": "445adc310dfdb47ad380ac01e0d56a8af471d01d7761e7c230871e5b3c3b329e",
+    "analysis/src/stage1d_online_monitor.py": "0a6b54b10845548213a2bfdd356313d1a7ed402e1cb64935d4631e5e84482065",
+    "analysis/src/stage2_mission.py": "9c7c64d53e09516f859e6882f64b116c0f97d55b65de66bc5b14d7567510496d",
+    "analysis/src/stage2b_annual.py": "f5b645a9260b9d28e1ed4f3c170d2a467746d0ded43677102d4207c825360b9b",
+    "analysis/src/stage3_central.py": "dc3cb30894903784b4069ee6f9eb24f15a93940945f44017dabc297470a53ccb",
+    "analysis/src/stage4_psa.py": "41707cadbac31b6e87b4dad86b3fc684aeeb729be2658ede61f46bff71a77b09",
+    "analysis/src/stage5_site.py": "8bcc3c107a84909f3c98596e3ca4b5783adfbeeba8c8873ca676700a3374d237",
+    "analysis/src/stage6_checks.py": "faca7f24c398d41be6123ada8152a7872b71f7e096f68d0b5db69e8855b76ed0",
+    "analysis/src/stage7_dynamic.py": "eb8317d2f2ad3ac32bcb581f648c8a45fc5f57defe92222e9fb0f3243a8d5562",
+    "analysis/src/stage8_posthoc.py": "2d588141ef6eb36583cd1a1fd874c2bc138d388f56af5e4af275060964c77b61",
+    "analysis/src/stage9_learning.py": "00161ad067a75f9f67d05a27430507311e904bc7936f69742d5416971b33a42a",
+    "analysis/src/stage9_learning_legacy.py": "33bccf085c42b6e929a5e1a39fe2a84268f2520f805b3a20a4cd977beabcf271",
+    "analysis/src/stage9_paired_prior_audit.py": "9cee960009679b67b0d688a183dae3bfd55bd43133ef56f00e37dd0b6313f211",
+    "analysis/src/stage9_reference.py": "89d02abc45c3ff8ea89f63ef2657708aa4bf8112c9cc6eb3259aa0c8cecb74e2",
+    "analysis/src/tables_learning.py": "7e04b3d907007d74e0baba0048014fdc28db96fdc46cf93ae9ba2007ca3afaf5",
+    "analysis/src/thermal.py": "4a94badb3cf1c0f9c10de4bb0e515c9aa3b29da1fbabbeda8438db2756ead3f8"
+  },
+  "repository_inputs": {
+    "1.gz": {
+      "bytes": 2790989,
+      "git_blob_sha": "afec0e24b284e6216b60a7824a35bfabc2f5c60d",
+      "sha256": "496349f650d65ab2f6989a10b8b064d59f800c044bb12eae9e3280ed20f5c609"
+    },
+    "2.gz": {
+      "bytes": 2845021,
+      "git_blob_sha": "3edcdb77586e23aa7729be46ddcd732b9bc5e55b",
+      "sha256": "1fcc34cb9892686495b4644f0e8ebf57bff7bff5186ad97fa747bb14b33cafbc"
+    },
+    "3.gz": {
+      "bytes": 2816917,
+      "git_blob_sha": "9a39adcdd5fc31a58f862546e302769cac8433a0",
+      "sha256": "19387940e6611980d982fe281f20a10a702daa6a6ef1a0acd7c244f2f71ab823"
+    },
+    "4.gz": {
+      "bytes": 2865962,
+      "git_blob_sha": "13183e97774c744fba6488cde0f7e1b58fef6270",
+      "sha256": "3d9e67390884b3d3484b613857593c0432780b6a435be8b662b62883852b7b21"
+    },
+    "5.gz": {
+      "bytes": 2741754,
+      "git_blob_sha": "05ed764895cf08726deff69b3107d8ecfbe84c11",
+      "sha256": "e4b00ee897e9365a755f31e5add26329d14771a155d91c3eb8ae8af51cd2585b"
+    },
+    "6.gz": {
+      "bytes": 2748396,
+      "git_blob_sha": "7a4f3fce3545078a202186d2765e029c173db73e",
+      "sha256": "940f94e90b9fc0f774ebc4be2f366c5ee11829849651f655ce3633be422e3d6b"
+    },
+    "7.gz": {
+      "bytes": 2736604,
+      "git_blob_sha": "04611c0794559256ba7091019f93cdef9ef166a4",
+      "sha256": "fe288fe6dd6682804ab37b38770c6de3e95d683b5f02b7ced66f04a92f0720db"
+    },
+    "8.gz": {
+      "bytes": 2263536,
+      "git_blob_sha": "141dee2786f5b91b823bc54834f6ae2264a57306",
+      "sha256": "a0065a23440c5bf865c4053e7571da07c4ca3a18fc00427ccce60c637ae055d6"
+    },
+    "9.gz": {
+      "bytes": 2771055,
+      "git_blob_sha": "b9321e10792e616b2b6a9b6378dc2d5ed28484b6",
+      "sha256": "ca2d66c1a47461b65f907deb2f5d43b2622f605ee1615c4839ea2a610857f65c"
+    },
+    "10.gz": {
+      "bytes": 2750357,
+      "git_blob_sha": "85aa8041333f847bf66e83f82adfc3e0ed6af937",
+      "sha256": "064df89d5292d97728ca66f6d9a38dfaef58c223a2f177c39346cee05615a926"
+    },
+    "11.gz": {
+      "bytes": 2812164,
+      "git_blob_sha": "d7fd94b7eee7abbd5ace8b8fae3b339715fcb17f",
+      "sha256": "f66b7727d4fdbda88af87c4f80ee10798929146c60e79960bc9ed8078b984a3d"
+    },
+    "12.gz": {
+      "bytes": 2806051,
+      "git_blob_sha": "79e5b5bfc72b4791f0b842ab70ca7ef1e1aa0da9",
+      "sha256": "5e3b0986b9828f16ba2a1fa57a701f0007a789efbcd9c7914766c066b7ca2bf9"
+    },
+    "13.gz": {
+      "bytes": 2758218,
+      "git_blob_sha": "c217ecf11e00a47e83cb63a4ae61360125125bbd",
+      "sha256": "2ce2648e7250908be47e894a1e397b5248fd49a498608419af9735a967006583"
+    },
+    "14.gz": {
+      "bytes": 1680276,
+      "git_blob_sha": "e6a11d6231af74bf909e6e6f84e8ede8962eb26c",
+      "sha256": "6aba0c080f5ef928d29ed75c08a79f4c46e96c88e903b5882ffd37fda970208d"
+    },
+    "15.gz": {
+      "bytes": 2741712,
+      "git_blob_sha": "2e866d5dd4cd28eb9092390369f74b48a7320cb9",
+      "sha256": "24adb797dcdb65e037f2b5cf34e7076fbabf2e70156b5e4189634bea190d6247"
+    },
+    "16.gz": {
+      "bytes": 2708072,
+      "git_blob_sha": "d9a73ac2fb8914d8c3ebe005752371cad4b2cfa3",
+      "sha256": "afc5dd270f60167fc1e69a8c8591285bef6fbc5ea39ddc324cc334bd75ccc582"
+    },
+    "17.gz": {
+      "bytes": 2765112,
+      "git_blob_sha": "56c042f3e378b32ab4eb6dac71e6cd44e21586f1",
+      "sha256": "f73226372fb2cc403921999f8085201d191cf69ce49e8323415f6fbe6ad75ecb"
+    },
+    "18.gz": {
+      "bytes": 2762371,
+      "git_blob_sha": "9e5624e6aeafea4b41f50fef0f7afd82cbf65226",
+      "sha256": "5d620ec6ad226f98318b89d909c95921a082a07916864867334ad3b8c457cdad"
+    }
+  }
+}

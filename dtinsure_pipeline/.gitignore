@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+analysis/data/*
+!analysis/data/site/
+analysis/data/site/*
+!analysis/data/site/README.md
+analysis/out/
+analysis/figures/
+analysis/figures_v2/
+paper/
+.venv/

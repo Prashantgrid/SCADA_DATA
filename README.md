@@ -18,3 +18,8 @@ See [NIST_PV_2015_2018](NIST_PV_2015_2018/README.md) for the one-minute measurem
 Dataset DOI: https://doi.org/10.18434/M3S67G
 
 The NIST data are a separate reference dataset and are not measurements from the plant in the original inverter exports.
+
+## DTINSURE analysis pipeline
+
+See [dtinsure_pipeline](dtinsure_pipeline/README.md) for the recovered Python analysis, configuration, reproduction runner and archived NIST diagnostics. The runner uses the existing inverter archives at the repository root. Its README documents the version scope, optional site-log input and reproduction commands.
+
