@@ -1,0 +1,344 @@
+{
+  "source": "https://doi.org/10.18154/RWTH-2024-04895",
+  "sha256": "10605d674dc84ea88af6f19f90da6b5dcedd011f1b158bdcfdb1344f7b41a2b2",
+  "BESS.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 508.0,
+    "FCR_pct": 99.0804012345679,
+    "1": {
+      "abs_active_MWh": 211.24233555555554,
+      "mean_S_power_2p1": 307542.4821846272,
+      "mean_abs_P_power_2p1": 306709.7092075626
+    },
+    "60": {
+      "abs_active_MWh": 205.4203588888889,
+      "mean_S_power_2p1": 280381.5985383544,
+      "mean_abs_P_power_2p1": 280372.2759271173
+    },
+    "900": {
+      "abs_active_MWh": 170.02003666666667,
+      "mean_S_power_2p1": 188949.9918060722,
+      "mean_abs_P_power_2p1": 188949.55160722608
+    },
+    "3600": {
+      "abs_active_MWh": 92.448805,
+      "mean_S_power_2p1": 54355.443915814096,
+      "mean_abs_P_power_2p1": 54355.131783747485
+    },
+    "abs_active_MWh_hourly_reduction_pct": 56.235664239904935,
+    "mean_S_power_2p1_hourly_reduction_pct": 82.32587461423205,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 82.2779878980084,
+    "Q_increment_pct": 0.27151829631224533
+  },
+  "Batt1.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 317.0,
+    "nonzero_setpoint_h": 17.719444444444445,
+    "p99_abs_Q_kvar": 215.0,
+    "1": {
+      "abs_active_MWh": 8.794112777777778,
+      "mean_S_power_2p1": 6375.165308548334,
+      "mean_abs_P_power_2p1": 3644.259044189855
+    },
+    "60": {
+      "abs_active_MWh": 8.765525,
+      "mean_S_power_2p1": 5607.505043213005,
+      "mean_abs_P_power_2p1": 3267.9045848530177
+    },
+    "900": {
+      "abs_active_MWh": 8.642351666666666,
+      "mean_S_power_2p1": 3759.8474235694744,
+      "mean_abs_P_power_2p1": 2245.6430389612924
+    },
+    "3600": {
+      "abs_active_MWh": 8.12661277777778,
+      "mean_S_power_2p1": 2169.1716787787254,
+      "mean_abs_P_power_2p1": 1233.23610166686
+    },
+    "abs_active_MWh_hourly_reduction_pct": 7.590305206077563,
+    "mean_S_power_2p1_hourly_reduction_pct": 65.97465989046393,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 66.15948299193926,
+    "Q_increment_pct": 74.93721580282389
+  },
+  "Batt2.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 323.0,
+    "nonzero_setpoint_h": 62.32694444444444,
+    "p99_abs_Q_kvar": 247.0,
+    "1": {
+      "abs_active_MWh": 14.942277222222222,
+      "mean_S_power_2p1": 14953.880684369458,
+      "mean_abs_P_power_2p1": 7936.958936306621
+    },
+    "60": {
+      "abs_active_MWh": 14.514466111111114,
+      "mean_S_power_2p1": 12841.795360924367,
+      "mean_abs_P_power_2p1": 6622.9435896327095
+    },
+    "900": {
+      "abs_active_MWh": 13.233363333333333,
+      "mean_S_power_2p1": 7976.936761386822,
+      "mean_abs_P_power_2p1": 3950.1244878810066
+    },
+    "3600": {
+      "abs_active_MWh": 10.466681111111113,
+      "mean_S_power_2p1": 3906.6986922104534,
+      "mean_abs_P_power_2p1": 1407.4776460249284
+    },
+    "abs_active_MWh_hourly_reduction_pct": 29.952570445253034,
+    "mean_S_power_2p1_hourly_reduction_pct": 73.87501763141704,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 82.26678936706351,
+    "Q_increment_pct": 88.40819014402118
+  },
+  "Batt3.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 313.0,
+    "nonzero_setpoint_h": 12.124722222222223,
+    "p99_abs_Q_kvar": 185.0,
+    "1": {
+      "abs_active_MWh": 5.360314166666667,
+      "mean_S_power_2p1": 4402.450289457569,
+      "mean_abs_P_power_2p1": 2174.889106514635
+    },
+    "60": {
+      "abs_active_MWh": 5.337629166666667,
+      "mean_S_power_2p1": 3828.801065635623,
+      "mean_abs_P_power_2p1": 1920.0850751105095
+    },
+    "900": {
+      "abs_active_MWh": 5.3146275,
+      "mean_S_power_2p1": 2546.4480857704475,
+      "mean_abs_P_power_2p1": 1217.0539048698754
+    },
+    "3600": {
+      "abs_active_MWh": 5.235805833333333,
+      "mean_S_power_2p1": 1727.7141734836357,
+      "mean_abs_P_power_2p1": 653.991505286234
+    },
+    "abs_active_MWh_hourly_reduction_pct": 2.3227805211044172,
+    "mean_S_power_2p1_hourly_reduction_pct": 60.755623348639574,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 69.92989190449865,
+    "Q_increment_pct": 102.42182814151425
+  },
+  "Batt4.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 324.0,
+    "nonzero_setpoint_h": 5.748611111111111,
+    "p99_abs_Q_kvar": 30.0,
+    "1": {
+      "abs_active_MWh": 3.296543333333333,
+      "mean_S_power_2p1": 2950.154609902179,
+      "mean_abs_P_power_2p1": 1294.0188600065778
+    },
+    "60": {
+      "abs_active_MWh": 3.286583888888889,
+      "mean_S_power_2p1": 2638.2836217665395,
+      "mean_abs_P_power_2p1": 1156.1725806040365
+    },
+    "900": {
+      "abs_active_MWh": 3.285205,
+      "mean_S_power_2p1": 1813.5179594831602,
+      "mean_abs_P_power_2p1": 667.416076104884
+    },
+    "3600": {
+      "abs_active_MWh": 3.284628888888889,
+      "mean_S_power_2p1": 1255.6502222256079,
+      "mean_abs_P_power_2p1": 235.77625741423165
+    },
+    "abs_active_MWh_hourly_reduction_pct": 0.3614223518304871,
+    "mean_S_power_2p1_hourly_reduction_pct": 57.43781637711378,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 81.77953469603733,
+    "Q_increment_pct": 127.9838958365091
+  },
+  "Batt5.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 331.0,
+    "nonzero_setpoint_h": 67.29305555555555,
+    "p99_abs_Q_kvar": 249.0,
+    "1": {
+      "abs_active_MWh": 30.12064,
+      "mean_S_power_2p1": 22817.726487152093,
+      "mean_abs_P_power_2p1": 14868.012890507345
+    },
+    "60": {
+      "abs_active_MWh": 29.85764444444444,
+      "mean_S_power_2p1": 19157.427577636045,
+      "mean_abs_P_power_2p1": 12523.14148597614
+    },
+    "900": {
+      "abs_active_MWh": 27.896451666666668,
+      "mean_S_power_2p1": 9072.933235708693,
+      "mean_abs_P_power_2p1": 6532.928483150413
+    },
+    "3600": {
+      "abs_active_MWh": 15.801765000000001,
+      "mean_S_power_2p1": 2297.079298026743,
+      "mean_abs_P_power_2p1": 1431.7698045959899
+    },
+    "abs_active_MWh_hourly_reduction_pct": 47.53841551839536,
+    "mean_S_power_2p1_hourly_reduction_pct": 89.93291772815249,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 90.37013341903867,
+    "Q_increment_pct": 53.4685680943977
+  },
+  "Batt6.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 329.0,
+    "nonzero_setpoint_h": 71.1511111111111,
+    "p99_abs_Q_kvar": 250.0,
+    "1": {
+      "abs_active_MWh": 29.729686944444445,
+      "mean_S_power_2p1": 23307.939248628823,
+      "mean_abs_P_power_2p1": 14715.235936871635
+    },
+    "60": {
+      "abs_active_MWh": 29.420399166666666,
+      "mean_S_power_2p1": 19613.8567338735,
+      "mean_abs_P_power_2p1": 12355.035702907617
+    },
+    "900": {
+      "abs_active_MWh": 27.719946944444445,
+      "mean_S_power_2p1": 9427.857288475481,
+      "mean_abs_P_power_2p1": 6529.381876376279
+    },
+    "3600": {
+      "abs_active_MWh": 15.977399166666666,
+      "mean_S_power_2p1": 2406.9221485973044,
+      "mean_abs_P_power_2p1": 1447.0553523891826
+    },
+    "abs_active_MWh_hourly_reduction_pct": 46.25776182398602,
+    "mean_S_power_2p1_hourly_reduction_pct": 89.67338071837946,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 90.16627828057226,
+    "Q_increment_pct": 58.393241865912906
+  },
+  "Batt7.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 330.0,
+    "nonzero_setpoint_h": 91.87944444444445,
+    "p99_abs_Q_kvar": 252.0,
+    "1": {
+      "abs_active_MWh": 32.48436916666667,
+      "mean_S_power_2p1": 27105.83089964643,
+      "mean_abs_P_power_2p1": 16291.911975592804
+    },
+    "60": {
+      "abs_active_MWh": 32.019126944444444,
+      "mean_S_power_2p1": 22810.062787550214,
+      "mean_abs_P_power_2p1": 13589.333103063738
+    },
+    "900": {
+      "abs_active_MWh": 29.173481944444443,
+      "mean_S_power_2p1": 11128.697751188192,
+      "mean_abs_P_power_2p1": 7036.537608188365
+    },
+    "3600": {
+      "abs_active_MWh": 15.798523055555558,
+      "mean_S_power_2p1": 3112.241980371464,
+      "mean_abs_P_power_2p1": 1392.0737885731473
+    },
+    "abs_active_MWh_hourly_reduction_pct": 51.3657692581361,
+    "mean_S_power_2p1_hourly_reduction_pct": 88.51818270432706,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 91.45543021188283,
+    "Q_increment_pct": 66.37599650829284
+  },
+  "Batt8.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 331.0,
+    "nonzero_setpoint_h": 77.27555555555556,
+    "p99_abs_Q_kvar": 250.0,
+    "1": {
+      "abs_active_MWh": 29.000690555555554,
+      "mean_S_power_2p1": 23350.31494710196,
+      "mean_abs_P_power_2p1": 14285.079784229649
+    },
+    "60": {
+      "abs_active_MWh": 28.621278888888888,
+      "mean_S_power_2p1": 19614.266606463607,
+      "mean_abs_P_power_2p1": 11967.289753839075
+    },
+    "900": {
+      "abs_active_MWh": 26.597627222222222,
+      "mean_S_power_2p1": 9418.768331090883,
+      "mean_abs_P_power_2p1": 6291.16253235745
+    },
+    "3600": {
+      "abs_active_MWh": 15.285736666666667,
+      "mean_S_power_2p1": 2548.5745997100025,
+      "mean_abs_P_power_2p1": 1393.2003921573591
+    },
+    "abs_active_MWh_hourly_reduction_pct": 47.29181831934538,
+    "mean_S_power_2p1_hourly_reduction_pct": 89.08548083619613,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 90.24716408167761,
+    "Q_increment_pct": 63.45946469882578
+  },
+  "Batt9.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 342.0,
+    "nonzero_setpoint_h": 78.17972222222222,
+    "p99_abs_Q_kvar": 251.0,
+    "1": {
+      "abs_active_MWh": 28.14949861111111,
+      "mean_S_power_2p1": 24072.883741256548,
+      "mean_abs_P_power_2p1": 14751.292903994452
+    },
+    "60": {
+      "abs_active_MWh": 27.571628055555557,
+      "mean_S_power_2p1": 20175.277692677686,
+      "mean_abs_P_power_2p1": 12253.681918665021
+    },
+    "900": {
+      "abs_active_MWh": 25.139126388888887,
+      "mean_S_power_2p1": 10403.449527825065,
+      "mean_abs_P_power_2p1": 6833.649641011701
+    },
+    "3600": {
+      "abs_active_MWh": 18.432253055555556,
+      "mean_S_power_2p1": 3979.9303467414625,
+      "mean_abs_P_power_2p1": 2631.6668578346753
+    },
+    "abs_active_MWh_hourly_reduction_pct": 34.52013724933624,
+    "mean_S_power_2p1_hourly_reduction_pct": 83.46716417725814,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 82.15975457227852,
+    "Q_increment_pct": 63.19168697909818
+  },
+  "Batt10.csv": {
+    "samples": 2592000,
+    "interpolated": 0,
+    "max_abs_Q_kvar": 340.0,
+    "nonzero_setpoint_h": 237.53416666666666,
+    "p99_abs_Q_kvar": 267.0,
+    "1": {
+      "abs_active_MWh": 39.38874,
+      "mean_S_power_2p1": 54601.302560746204,
+      "mean_abs_P_power_2p1": 21978.85613761596
+    },
+    "60": {
+      "abs_active_MWh": 35.79039777777778,
+      "mean_S_power_2p1": 44429.93879430399,
+      "mean_abs_P_power_2p1": 14677.025274380407
+    },
+    "900": {
+      "abs_active_MWh": 20.338025,
+      "mean_S_power_2p1": 20666.001000976536,
+      "mean_abs_P_power_2p1": 2746.560840695694
+    },
+    "3600": {
+      "abs_active_MWh": 6.842104444444445,
+      "mean_S_power_2p1": 12567.155154896325,
+      "mean_abs_P_power_2p1": 224.88803627389882
+    },
+    "abs_active_MWh_hourly_reduction_pct": 82.62928835894611,
+    "mean_S_power_2p1_hourly_reduction_pct": 76.98378140170769,
+    "mean_abs_P_power_2p1_hourly_reduction_pct": 98.97679826981982,
+    "Q_increment_pct": 148.42649780712742
+  }
+}
